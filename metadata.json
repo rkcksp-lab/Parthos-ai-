@@ -1,0 +1,12 @@
+{
+  "name": "Parthos AI",
+  "description": "A real-time AI voice assistant like Jarvis, named Parthos, with live vision, 3D model visualization on any topic, and cinematic video generation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
